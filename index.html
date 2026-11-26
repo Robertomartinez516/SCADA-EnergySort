@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SCADA EnergySort</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>SCADA EnergySort</h1>
+  <p>Simulación de demanda eléctrica con QuickSort</p>
+
+  <section class="panel">
+    <h2>Control de simulación</h2>
+    <button id="cargar">Cargar datos</button>
+    <button id="ordenar" disabled>Ejecutar QuickSort</button>
+    <button id="pausar" disabled>Pausar</button>
+    <button id="reiniciar">Reiniciar</button>
+
+    <label for="velocidad">Velocidad de animación</label>
+    <input id="velocidad" type="range" min="1" max="5" value="3">
+  </section>
+
+  <section class="panel">
+    <h2>Lecturas de demanda (MW)</h2>
+    <div id="grafica" class="grafica"></div>
+    <p id="estado">Carga datos para comenzar.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Métricas</h2>
+    <p>Comparaciones: <strong id="comparaciones">0</strong></p>
+    <p>Intercambios: <strong id="intercambios">0</strong></p>
+    <p>Tiempo activo de simulación: <strong id="tiempo">0</strong> ms</p>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
